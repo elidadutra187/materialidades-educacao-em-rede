@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" data-theme="light"><head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Materialidade e Educação em Rede | Cartografia Conceitual ANT</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
@@ -1205,82 +1205,6 @@
             .legend-item span { display: none; }
             .legend-item { padding: 10px; }
         }
-    
-    /* Institutional public interface — responsive map, no academic data changes */
-    .app-shell{height:100%;height:100dvh;padding:0;display:flex;flex-direction:column;min-height:0}
-    .topbar{position:relative;inset:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,550px);gap:12px;align-items:center;padding:8px max(12px,env(safe-area-inset-right)) 8px max(12px,env(safe-area-inset-left));padding-top:max(8px,env(safe-area-inset-top));background:#fff;border-bottom:1px solid #dce1e6;flex:0 0 auto}
-    .brand-pill,.floating-tools{min-height:0;padding:0;background:none;border:0;box-shadow:none;backdrop-filter:none;border-radius:0;max-width:none;width:100%;min-width:0}
-    .brand-mark,.brand-copy span,.brand-copy small,.auth-pill{display:none!important}
-    .brand-copy strong{font-size:clamp(1.12rem,2.2vw,1.7rem);line-height:1.08;font-weight:700}
-    .floating-tools{display:flex;flex-direction:row;align-items:center;gap:8px}
-    .topbar-actions{width:auto;gap:6px;flex:none}
-    .header-btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 12px;border-radius:10px;font-size:.9rem}
-    .search-input{height:44px;font-size:16px;border-radius:10px;padding-left:34px}
-    .search-icon{left:10px;font-size:13px}
-    .search-results{max-height:min(52vh,360px);overflow:auto;overscroll-behavior:contain}
-    .main-stage{flex:1;min-height:0;height:auto;border:0;border-radius:0;box-shadow:none;background:#e0e2e3}
-    .map-shell{background:#e0e2e3 url("data:image/webp;base64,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") center top / contain no-repeat}
-    .map-grid{display:none}
-    #networkCanvas{display:block;touch-action:none;overscroll-behavior:contain;-webkit-user-select:none;-webkit-touch-callout:none;background:transparent}
-    .stats-badge{top:10px;left:12px;right:auto;max-width:65%;font-size:.72rem;padding:7px 10px;border-radius:10px}
-    .zoom-indicator{top:auto;bottom:164px;right:12px;left:auto;transform:none}
-    .instructions{display:none}
-    .legend{left:12px;right:auto;bottom:max(12px,env(safe-area-inset-bottom));transform:none;display:flex;flex-direction:column;align-items:stretch;width:min(236px,calc(100% - 86px));border-radius:16px;padding:4px;overflow:visible;gap:0;background:#fff;z-index:6}
-    .legend-header{display:block}
-    .legend-toggle{width:100%;height:44px;display:flex;justify-content:space-between;align-items:center;padding:0 12px;font-weight:600;border:0;border-radius:10px;color:var(--text-primary);background:none;cursor:pointer}
-    .legend-chevron{font-size:1.2rem;transform:rotate(180deg)}
-    .legend.collapsed .legend-chevron{transform:none}
-    .legend-items{display:flex;flex-direction:column;align-items:stretch;gap:2px;padding:4px;max-height:min(50vh,350px);overflow:auto;overscroll-behavior:contain}
-    .legend.collapsed .legend-items{display:none}
-    .legend-item{min-height:40px;padding:8px 10px;border-radius:9px;font-size:.85rem;white-space:normal;line-height:1.2}
-    .legend-item span{display:inline!important}
-    .map-controls{right:12px;bottom:max(12px,env(safe-area-inset-bottom));gap:6px}
-    .map-control-btn{border-radius:11px;background:white}
-    .detail-panel,.actions-panel{top:12px;bottom:12px;border-radius:20px;z-index:10;max-width:calc(100% - 24px)}
-    .panel-header{flex:none}
-    .panel-header-top>div:first-child{min-width:0}
-    .panel-actions{flex:none}
-    .panel-close{width:44px;height:44px;font-size:22px}
-    .panel-meta{grid-template-columns:1fr}
-    .panel-scroll{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
-    .action-tabs{grid-auto-columns:minmax(94px,1fr);overflow:auto;overscroll-behavior-x:contain}
-    .tooltip{max-width:min(240px,calc(100% - 24px))}
-    .detail-panel:not(.open),.actions-panel:not(.open){visibility:hidden}
-    .detail-panel.open,.actions-panel.open{visibility:visible}
-    .about-dialog{width:min(560px,calc(100% - 24px));max-height:85dvh;margin:auto;padding:20px;border:1px solid #dce1e6;border-radius:20px;background:white;color:var(--text-primary);box-shadow:var(--shadow-strong);overflow:auto}
-    .about-dialog::backdrop{background:rgba(15,23,42,.35)}
-    .about-dialog header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
-    .about-dialog h2{font-family:var(--font-display);font-size:1.55rem;line-height:1.1}
-    .about-dialog p{white-space:pre-line;font-family:var(--font-serif);line-height:1.65;font-size:1rem}
-    :focus-visible{outline:2px solid #336ccf;outline-offset:2px}
-    @media(max-width:960px){
-      .topbar{grid-template-columns:1fr;gap:5px;padding-bottom:7px}
-      .brand-copy strong{font-size:clamp(1.18rem,4vw,1.5rem)}
-      .floating-tools{gap:6px}
-      .header-btn{padding:0 10px;font-size:.84rem}
-      .map-shell{background-position:center top;background-size:100% auto}
-      #networkCanvas{position:absolute;inset: min(12vw,88px) 0 0;height:calc(100% - min(12vw,88px))}
-      .stats-badge{max-width:63%;font-size:.68rem;top:8px;left:8px}
-      .detail-panel,.actions-panel{position:absolute;left:0;right:0;top:auto;bottom:0;width:100%;max-width:none;height:min(69%,620px);min-height:0;border-radius:22px 22px 0 0;transform:translateY(105%);padding-bottom:env(safe-area-inset-bottom);background:#fff;backdrop-filter:none}
-      .detail-panel.open,.actions-panel.open{transform:translateY(0)}
-      .detail-panel.open{z-index:12}
-      .detail-panel::before,.actions-panel::before{content:"";width:36px;height:4px;border-radius:9px;background:#c5cbd3;display:block;margin:7px auto 0;flex:none}
-      .panel-header{padding:9px 12px 10px;gap:6px;max-height:45%;overflow:auto}
-      .panel-header-top{gap:7px}
-      .panel-title{font-size:1.4rem;overflow-wrap:anywhere}
-      .panel-subtitle{font-size:.82rem;line-height:1.35}
-      .panel-category{font-size:.65rem}
-      .panel-actions{gap:4px}
-      .panel-actions .ghost-btn{height:44px;padding:0 8px;font-size:.8rem}
-      .panel-body{padding:12px}
-      .meta-card{padding:6px 10px;font-size:.8rem}
-      .section-content,.example-text,.refs-list li{font-size:.96rem;overflow-wrap:anywhere}
-      .tooltip{display:none}
-      .about-dialog{max-height:82dvh}
-    }
-    @media(max-width:380px){.topbar{padding-left:8px;padding-right:8px}.header-btn{padding:0 8px}.search-input{padding-right:5px}.panel-actions .ghost-btn{padding:0 6px}.panel-title{font-size:1.25rem}}
-    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0ms!important}}
-
     </style>
 </head>
 <body>
@@ -1304,11 +1228,11 @@
                 <div class="topbar-actions">
                     <button class="header-btn" type="button" onclick="toggleIntroPanel()" aria-label="Sobre a pesquisa">Sobre</button>
                     <button class="header-btn" type="button" onclick="openActionsPanel()" aria-label="Abrir ações do AVA/Univesp">Ações</button>
-                    <div class="auth-pill hidden" id="authStatus"><span class="auth-dot"></span><span>Modo leitura</span></div>
+                    <div class="auth-pill" id="authStatus"><span class="auth-dot"></span><span>Modo leitura</span></div>
                     <button class="ghost-btn hidden" type="button" id="addNodeBtn" onclick="openNodeModal()">Novo no</button>
                     <button class="ghost-btn hidden" type="button" id="layoutToggleBtn" onclick="toggleLayoutMode()">Mover nos</button>
                     <button class="ghost-btn hidden" type="button" id="publishHtmlBtn" onclick="publishHtml()">Publicar HTML</button>
-                    <button class="primary-btn hidden" type="button" id="authToggleBtn" onclick="handleAuthButton()">Editar</button>
+                    <button class="primary-btn" type="button" id="authToggleBtn" onclick="handleAuthButton()">Editar</button>
                 </div>
             </div>
         </header>
@@ -1317,21 +1241,22 @@
                 <div class="map-grid" aria-hidden="true"></div>
                 <div class="stats-badge" id="statsBadge"><strong>52</strong> conceitos ativos · <strong>184</strong> conexoes mapeadas</div>
                 <svg id="networkCanvas" role="img" aria-label="Grafico de conceitos conectados" tabindex="0" viewBox="-703.836344314559 -517.4801362088535 1500 1100" style="cursor: grab;"></svg>
-                <div class="instructions" id="instructions" style="opacity: 0.72;"><kbd>+</kbd><kbd>-</kbd> zoom · <kbd>/</kbd> busca · arraste para navegar</div>
+                <div class="instructions" id="instructions" style="opacity: 0.72;"><kbd>+</kbd><kbd>-</kbd> zoom · <kbd>/</kbd> busca · em edição, arraste os nós para reorganizar o mapa</div>
                 <div class="tooltip" id="tooltip" role="tooltip" style="left: 919px; top: 267px;"><div class="tooltip-title">Tiago Barcelos Pereira Salgado</div><div class="tooltip-subtitle">A virada não humana na comunicação</div></div>
                 <div class="zoom-indicator" id="zoomIndicator">61%</div>
                 <div class="minimap" id="minimap"><svg id="minimapSvg" viewBox="-607.5 -428 1475.5 886.5"><circle cx="-90" cy="8" r="7" class="minimap-node"></circle><circle cx="-528" cy="-226" r="7" class="minimap-node"></circle><circle cx="-534" cy="-72" r="7" class="minimap-node"></circle><circle cx="-528" cy="90" r="7" class="minimap-node"></circle><circle cx="-506" cy="240" r="7" class="minimap-node"></circle><circle cx="-275" cy="-112" r="7" class="minimap-node"></circle><circle cx="-358" cy="-314" r="7" class="minimap-node"></circle><circle cx="76" cy="-340" r="7" class="minimap-node"></circle><circle cx="344" cy="258" r="7" class="minimap-node"></circle><circle cx="454" cy="-2" r="7" class="minimap-node"></circle><circle cx="454" cy="288" r="7" class="minimap-node"></circle><circle cx="152" cy="338" r="7" class="minimap-node"></circle><circle cx="-120" cy="336" r="7" class="minimap-node"></circle><circle cx="522" cy="98" r="7" class="minimap-node"></circle><circle cx="-261" cy="124" r="7" class="minimap-node"></circle><circle cx="-346" cy="298" r="7" class="minimap-node"></circle><circle cx="-122" cy="-364" r="7" class="minimap-node"></circle><circle cx="304" cy="-290" r="7" class="minimap-node"></circle><circle cx="502" cy="-122" r="7" class="minimap-node"></circle><circle cx="-88" cy="-172" r="7" class="minimap-node"></circle><circle cx="123" cy="-208" r="7" class="minimap-node"></circle><circle cx="64" cy="-100" r="7" class="minimap-node"></circle><circle cx="368" cy="188" r="7" class="minimap-node"></circle><circle cx="-78" cy="-276" r="7" class="minimap-node"></circle><circle cx="52" cy="240" r="7" class="minimap-node"></circle><circle cx="-224" cy="238" r="7" class="minimap-node"></circle><circle cx="376" cy="366" r="7" class="minimap-node"></circle><circle cx="614" cy="-1" r="7" class="minimap-node"></circle><circle cx="-314" cy="386" r="7" class="minimap-node"></circle><circle cx="590" cy="236" r="7" class="minimap-node"></circle><circle cx="576" cy="-248" r="7" class="minimap-node"></circle><circle cx="374" cy="92" r="7" class="minimap-node"></circle><circle cx="401" cy="-212" r="7" class="minimap-node"></circle><circle cx="465" cy="-380" r="7" class="minimap-node"></circle><circle cx="206" cy="214" r="7" class="minimap-node"></circle><circle cx="178" cy="46" r="7" class="minimap-node"></circle><circle cx="250" cy="-180" r="7" class="minimap-node"></circle><circle cx="-360" cy="-42" r="7" class="minimap-node"></circle><circle cx="-236" cy="-224" r="7" class="minimap-node"></circle><circle cx="316" cy="-42" r="7" class="minimap-node"></circle><circle cx="250" cy="124" r="7" class="minimap-node"></circle><circle cx="70" cy="402" r="7" class="minimap-node"></circle><circle cx="721" cy="-245" r="7" class="minimap-node"></circle><circle cx="794" cy="-7" r="7" class="minimap-node"></circle><circle cx="645" cy="-139" r="7" class="minimap-node"></circle><circle cx="-461" cy="15" r="7" class="minimap-node"></circle><circle cx="800" cy="-100" r="7" class="minimap-node"></circle><circle cx="-332" cy="40" r="7" class="minimap-node"></circle><circle cx="564" cy="344" r="7" class="minimap-node"></circle><circle cx="757" cy="197" r="7" class="minimap-node"></circle><circle cx="712" cy="94" r="7" class="minimap-node"></circle><circle cx="-58" cy="237" r="7" class="minimap-node"></circle><rect x="-703.836344314559" y="-517.4801362088535" width="1500" height="1100" class="minimap-viewport"></rect></svg></div>
-                <nav class="legend collapsed" id="legend" aria-label="Legenda de categorias">
+                <nav class="legend" id="legend" aria-label="Legenda de categorias">
                     <div class="legend-header">
-                        <button class="legend-toggle" type="button" onclick="toggleLegend()" aria-expanded="false" aria-controls="legendItems"><span>Categorias</span><span aria-hidden="true" class="legend-chevron">⌃</span></button>
+                        <h4>Camadas</h4>
+                        <button class="legend-toggle" type="button">▲</button>
                     </div>
-                    <div class="legend-items" id="legendItems">
+                    <div class="legend-items">
                         <div class="legend-item" data-category="central" onclick="filterByCategory('central')" tabindex="0" role="button"><div class="legend-color" style="background: var(--cat-central-solid);"></div><span>Central</span></div>
                         <div class="legend-item" data-category="autor" onclick="filterByCategory('autor')" tabindex="0" role="button"><div class="legend-color" style="background: var(--cat-autor-solid);"></div><span>Autores</span></div>
-                        <div class="legend-item" data-category="vocabulario" onclick="filterByCategory('vocabulario')" tabindex="0" role="button"><div class="legend-color" style="background: var(--cat-vocabulario-solid);"></div><span>Vocabulário</span></div>
+                        <div class="legend-item" data-category="vocabulario" onclick="filterByCategory('vocabulario')" tabindex="0" role="button"><div class="legend-color" style="background: var(--cat-vocabulario-solid);"></div><span>Vocabul.</span></div>
                         <div class="legend-item" data-category="conceito" onclick="filterByCategory('conceito')" tabindex="0" role="button"><div class="legend-color" style="background: var(--cat-conceito-solid);"></div><span>Conceitos</span></div>
                         <div class="legend-item" data-category="tecnologia" onclick="filterByCategory('tecnologia')" tabindex="0" role="button"><div class="legend-color" style="background: var(--cat-tecnologia-solid);"></div><span>Tecnologias</span></div>
-                        <div class="legend-item" data-category="pratica" onclick="filterByCategory('pratica')" tabindex="0" role="button"><div class="legend-color" style="background: var(--cat-pratica-solid);"></div><span>Práticas</span></div>
+                        <div class="legend-item" data-category="pratica" onclick="filterByCategory('pratica')" tabindex="0" role="button"><div class="legend-color" style="background: var(--cat-pratica-solid);"></div><span>Praticas</span></div>
                         <div class="legend-item" data-category="contexto" onclick="filterByCategory('contexto')" tabindex="0" role="button"><div class="legend-color" style="background: var(--cat-contexto-solid);"></div><span>Contexto</span></div>
                     </div>
                 </nav>
@@ -1350,13 +1275,13 @@
                             <p id="panelSubtitle" class="panel-subtitle">O mapa agora parte do AVA/Univesp como epicentro. Clique em um nó para abrir a camada correspondente.</p>
                         </div>
                         <div class="panel-actions">
-                            <button class="ghost-btn hidden" type="button" id="editToggleBtn" onclick="toggleEditMode()" disabled="">Editar</button>
+                            <button class="ghost-btn" type="button" id="editToggleBtn" onclick="toggleEditMode()" disabled="">Editar</button>
                             <button class="ghost-btn" type="button" id="actionsToggleBtn" onclick="openActionsPanel()">Ações</button>
                             <button class="panel-close" type="button" onclick="closePanel()" aria-label="Fechar painel">×</button>
                         </div>
                     </div>
                     <div class="panel-meta">
-                        <div class="meta-card hidden"><strong>Status</strong><span id="editorAccess">Leitura publica</span></div>
+                        <div class="meta-card"><strong>Status</strong><span id="editorAccess">Leitura publica</span></div>
                             <div class="meta-card"><strong>Conexoes</strong><span id="panelConnectionCount">Selecione um conceito para ver conexoes.</span></div>
                     </div>
                 </div>
@@ -1400,7 +1325,6 @@
                 <span id="selectedMetric">0</span>
             </div>
         </main>
-        <dialog class="about-dialog" id="aboutDialog" aria-labelledby="aboutHeading"><header><h2 id="aboutHeading">Sobre a pesquisa</h2><button class="panel-close" type="button" onclick="document.getElementById('aboutDialog').close()" aria-label="Fechar sobre">×</button></header><p></p></dialog>
     </div>
     <div class="modal-backdrop" id="authModal" aria-hidden="true">
         <div class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
@@ -2442,7 +2366,22 @@ Curadoria de conteúdos"></textarea>
     const publishedState = readPublishedState();
 
     function loadEditableData() {
-        return JSON.parse(JSON.stringify(publishedState.data));
+        const base = cloneDefaultData();
+        Object.entries(publishedState.data || {}).forEach(([id, entry]) => {
+            if (!entry || typeof entry !== 'object') return;
+            base[id] = base[id] ? { ...base[id], ...entry } : entry;
+        });
+        try {
+            const raw = localStorage.getItem(DATA_STORAGE_KEY);
+            if (!raw) return base;
+            const saved = JSON.parse(raw);
+            Object.entries(saved).forEach(([id, entry]) => {
+                base[id] = base[id] ? { ...base[id], ...entry } : entry;
+            });
+        } catch (error) {
+            console.warn('Não foi possível carregar dados editados.', error);
+        }
+        return base;
     }
 
     let data = loadEditableData();
@@ -2556,11 +2495,47 @@ Curadoria de conteúdos"></textarea>
     }
 
     function loadNodes() {
-        return JSON.parse(JSON.stringify(publishedState.nodes));
+        const merged = new Map(cloneDefaultNodes().map(node => [node.id, node]));
+        publishedState.nodes.forEach(node => {
+            if (!node?.id) return;
+            merged.set(node.id, merged.has(node.id) ? { ...merged.get(node.id), ...node } : node);
+        });
+        try {
+            const raw = localStorage.getItem(NODE_STORAGE_KEY);
+            if (!raw) return Array.from(merged.values());
+            const saved = JSON.parse(raw);
+            saved.forEach(node => {
+                if (!node?.id) return;
+                merged.set(node.id, merged.has(node.id) ? { ...merged.get(node.id), ...node } : node);
+            });
+            return Array.from(merged.values());
+        } catch (error) {
+            console.warn('Não foi possível carregar nós.', error);
+            return cloneDefaultNodes();
+        }
     }
 
     function loadEdges() {
-        return JSON.parse(JSON.stringify(publishedState.edges));
+        const merged = new Map();
+        [...cloneDefaultEdges(), ...publishedState.edges].forEach(edge => {
+            if (!edge?.from || !edge?.to) return;
+            const key = `${edge.from}::${edge.to}::${edge.type || 'primary'}`;
+            merged.set(key, edge);
+        });
+        try {
+            const raw = localStorage.getItem(EDGE_STORAGE_KEY);
+            if (!raw) return Array.from(merged.values());
+            const saved = JSON.parse(raw);
+            [...Array.from(merged.values()), ...saved].forEach(edge => {
+                if (!edge?.from || !edge?.to) return;
+                const key = `${edge.from}::${edge.to}::${edge.type || 'primary'}`;
+                merged.set(key, edge);
+            });
+            return Array.from(merged.values());
+        } catch (error) {
+            console.warn('Não foi possível carregar conexões.', error);
+            return cloneDefaultEdges();
+        }
     }
 
     let nodes = loadNodes();
@@ -2710,7 +2685,9 @@ Curadoria de conteúdos"></textarea>
         persistData();
     }
 
-    // Published research is authoritative. Legacy editor migrations are not executed.
+    applyReportModelVersion();
+    applyArticleAuthorLayer();
+    applyLayoutVersion();
 
     // ACOES DO AVA/UNIVESP (seção nova)
     let actionsData = loadActions();
@@ -2718,15 +2695,29 @@ Curadoria de conteúdos"></textarea>
     let currentRolesLookup = {};
 
     function loadActions() {
-        return JSON.parse(JSON.stringify(publishedState.actions));
+        const base = JSON.parse(JSON.stringify(defaultActions));
+        try {
+            const raw = localStorage.getItem(ACTIONS_STORAGE_KEY);
+            const saved = raw ? JSON.parse(raw) : (publishedState.actions && typeof publishedState.actions === 'object' ? publishedState.actions : null);
+            if (!saved) return base;
+            Object.keys(base).forEach(id => {
+                if (saved[id]) base[id] = { ...base[id], ...saved[id] };
+            });
+        } catch (error) {
+            console.warn('Não foi possível carregar ações.', error);
+        }
+        return base;
     }
 
     function persistActions() {
-        // Public read-only map: no local edits.
+        try {
+            localStorage.setItem(ACTIONS_STORAGE_KEY, JSON.stringify(actionsData));
+        } catch (error) {
+            console.warn('Não foi possível salvar ações.', error);
+        }
     }
 
     function openActionsPanel() {
-        if(matchMedia('(max-width:960px)').matches&&document.getElementById('detailPanel').classList.contains('open'))closePanel();
         document.getElementById('actionsPanel').classList.add('open');
         if (!activeActionId) activeActionId = Object.keys(actionsData)[0];
         renderActionTabs();
@@ -3578,75 +3569,152 @@ Curadoria de conteúdos"></textarea>
     }
 
     function setupInteractions() {
-        const svg=document.getElementById('networkCanvas');
-        const points=new Map();
-        let moved=false, origin=null, previous=null, suppressUntil=0;
-        const point=e=>({x:e.clientX,y:e.clientY});
-        const midpoint=(a,b)=>({x:(a.x+b.x)/2,y:(a.y+b.y)/2});
-        const distance=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
-        const pan=(from,to)=>{
-            const a=getPointerSvgPoint(svg,from.x,from.y), b=getPointerSvgPoint(svg,to.x,to.y);
-            viewBox.x+=a.x-b.x;viewBox.y+=a.y-b.y;
-            updateViewBox();renderMinimap();
-        };
-        svg.addEventListener('pointerdown',e=>{
-            if(e.pointerType==='mouse'&&e.button!==0)return;
-            if(points.size>=2)return;
-            if(!points.size){moved=false;origin=point(e);previous=origin;}
-            points.set(e.pointerId,point(e));
-            if(points.size===2){moved=true;hideTooltip();for(const id of points.keys())svg.setPointerCapture?.(id);}
+        const svg = document.getElementById('networkCanvas');
+        svg.addEventListener('pointermove', event => {
+            if (!draggedNodeId) return;
+            const point = getPointerSvgPoint(svg, event.clientX, event.clientY);
+            setNodePosition(draggedNodeId, point.x, point.y);
+            // v6 fix (performance): applySelectionStyles() já seta selectedNode e chama
+            // renderNetwork() internamente — o renderNetwork() explícito logo antes dela era
+            // um segundo rebuild completo do SVG a cada evento de pointermove (dezenas de
+            // vezes por arraste), desperdiçado e podendo deixar o arraste "engasgado" em
+            // mapas maiores.
+            applySelectionStyles(draggedNodeId);
+            updateMetrics();
+            updateFocusPanel();
         });
-        svg.addEventListener('pointermove',e=>{
-            if(!points.has(e.pointerId))return;
-            const old=points.get(e.pointerId), now=point(e);
-            if(points.size===2){
-                const other=[...points.entries()].find(([id])=>id!==e.pointerId)[1];
-                const before=midpoint(old,other),after=midpoint(now,other);
-                const d=distance(now,other);
-                if(d>4){pan(before,after);zoom(distance(old,other)/d,after.x,after.y);}
-                points.set(e.pointerId,now);moved=true;return;
+        const finishNodeDrag = event => {
+            if (!draggedNodeId) return;
+            const activeId = draggedNodeId;
+            const draggedGroup = document.querySelector(`.node[data-id="${activeId}"]`);
+            draggedGroup?.classList.remove('dragging');
+            if (dragPointerId !== null && draggedGroup?.hasPointerCapture?.(dragPointerId)) {
+                draggedGroup.releasePointerCapture(dragPointerId);
             }
-            if(!moved&&distance(origin,now)>6){moved=true;hideTooltip();svg.setPointerCapture?.(e.pointerId);svg.style.cursor='grabbing';}
-            if(moved)pan(previous,now);
-            previous=now;points.set(e.pointerId,now);
-        });
-        const finish=e=>{
-            if(!points.has(e.pointerId))return;
-            points.delete(e.pointerId);
-            if(moved)suppressUntil=performance.now()+350;
-            if(points.size){previous=[...points.values()][0];origin=previous;}
-            else{svg.style.cursor='grab';previous=null;}
+            draggedNodeId = null;
+            dragPointerId = null;
+            persistData();
+            renderNetwork();
+            selectNode(activeId);
+            if (isLayoutMode) showToast('Posicao atualizada. Use Publicar HTML para gravar no arquivo.');
+            if (event) event.stopPropagation();
         };
-        svg.addEventListener('pointerup',finish);
-        svg.addEventListener('pointercancel',finish);
-        svg.addEventListener('lostpointercapture',finish);
-        svg.addEventListener('pointerleave',e=>{if(!svg.hasPointerCapture?.(e.pointerId))finish(e);});
-        svg.addEventListener('click',e=>{
-            if(performance.now()<suppressUntil){e.stopImmediatePropagation();return;}
-            if(!e.target.closest('.node,.edge')&&selectedNode)closePanel();
-        },true);
-        svg.addEventListener('wheel',e=>{e.preventDefault();zoom(e.deltaY>0?1.1:.9,e.clientX,e.clientY);},{passive:false});
-        document.querySelectorAll('.legend-item').forEach(el=>el.addEventListener('keydown',e=>{
-            if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click();}
-        }));
-        document.addEventListener('pointerdown',e=>{
-            const legend=document.getElementById('legend');
-            if(!legend.contains(e.target)&&!legend.classList.contains('collapsed'))toggleLegend();
+        svg.addEventListener('pointerup', finishNodeDrag);
+        svg.addEventListener('pointercancel', finishNodeDrag);
+        svg.addEventListener('mousedown', event => {
+            if (draggedNodeId) return;
+            if (event.target === svg || event.target.tagName === 'path') {
+                isDragging = true;
+                didPan = false;
+                dragStart = { x: event.clientX, y: event.clientY };
+                svg.style.cursor = 'grabbing';
+            }
         });
-        const dialog=document.getElementById('aboutDialog');
-        dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+        // Bug 1 fix: clicar no espaço em branco (fundo do SVG) desseleciona o nó e fecha o painel
+        // didPan impede que um arraste (pan) do mapa seja interpretado como clique para fechar
+        // v6 fix: o card de cada nó é um <rect> e cada aresta é um <path>, então o teste antigo
+        // (tagName === 'path'/'rect') também disparava closePanel() logo depois de selectNode(),
+        // apagando o destaque de conexões assim que um nó era clicado. Agora só fecha o painel
+        // quando o clique realmente não foi em cima de um nó ou de uma aresta.
+        svg.addEventListener('click', event => {
+            if (didPan) return;
+            if (event.target.closest('.node') || event.target.closest('.edge')) return;
+            if (event.target === svg || event.target.tagName === 'path' || event.target.tagName === 'rect') {
+                if (selectedNode || document.getElementById('detailPanel').classList.contains('open')) {
+                    closePanel();
+                }
+            }
+        });
+        svg.addEventListener('mousemove', event => {
+            if (draggedNodeId) return;
+            if (!isDragging) return;
+            const dx = (event.clientX - dragStart.x) * (viewBox.w / svg.clientWidth);
+            const dy = (event.clientY - dragStart.y) * (viewBox.h / svg.clientHeight);
+            if (Math.abs(dx) > 2 || Math.abs(dy) > 2) didPan = true;
+            viewBox.x -= dx;
+            viewBox.y -= dy;
+            dragStart = { x: event.clientX, y: event.clientY };
+            updateViewBox();
+            renderMinimap();
+        });
+        svg.addEventListener('mouseup', () => {
+            if (draggedNodeId) return;
+            isDragging = false;
+            // didPan é mantido até o clique seguinte para o guard do handler de click;
+            // resetamos em seguida para que um novo clique sem arraste feche o painel
+            setTimeout(() => { didPan = false; }, 0);
+            svg.style.cursor = 'grab';
+        });
+        svg.addEventListener('mouseleave', () => {
+            if (draggedNodeId) return;
+            isDragging = false;
+            svg.style.cursor = 'grab';
+        });
+        svg.addEventListener('wheel', event => {
+            event.preventDefault();
+            const zoomFactor = event.deltaY > 0 ? 1.1 : 0.9;
+            zoom(zoomFactor, event.clientX, event.clientY);
+        }, { passive: false });
+
+        let lastTouchDistance = 0;
+        svg.addEventListener('touchstart', event => {
+            if (draggedNodeId) return;
+            if (event.touches.length === 1) {
+                isDragging = true;
+                dragStart = { x: event.touches[0].clientX, y: event.touches[0].clientY };
+            } else if (event.touches.length === 2) {
+                isDragging = false;
+                lastTouchDistance = Math.hypot(
+                    event.touches[0].clientX - event.touches[1].clientX,
+                    event.touches[0].clientY - event.touches[1].clientY
+                );
+            }
+        }, { passive: false });
+        svg.addEventListener('touchmove', event => {
+            if (draggedNodeId) return;
+            event.preventDefault();
+            if (event.touches.length === 1 && isDragging) {
+                const dx = (event.touches[0].clientX - dragStart.x) * (viewBox.w / svg.clientWidth);
+                const dy = (event.touches[0].clientY - dragStart.y) * (viewBox.h / svg.clientHeight);
+                viewBox.x -= dx;
+                viewBox.y -= dy;
+                dragStart = { x: event.touches[0].clientX, y: event.touches[0].clientY };
+                updateViewBox();
+                renderMinimap();
+            } else if (event.touches.length === 2) {
+                const distance = Math.hypot(
+                    event.touches[0].clientX - event.touches[1].clientX,
+                    event.touches[0].clientY - event.touches[1].clientY
+                );
+                zoom(
+                    lastTouchDistance / distance,
+                    (event.touches[0].clientX + event.touches[1].clientX) / 2,
+                    (event.touches[0].clientY + event.touches[1].clientY) / 2
+                );
+                lastTouchDistance = distance;
+            }
+        }, { passive: false });
+        svg.addEventListener('touchend', () => {
+            if (draggedNodeId) return;
+            isDragging = false;
+        });
     }
 
-    function zoom(factor,cx,cy) {
-        if(!Number.isFinite(factor)||factor<=0)return;
-        const svg=document.getElementById('networkCanvas');
-        const anchor=getPointerSvgPoint(svg,cx,cy);
-        const scale=Math.max(120/viewBox.w,Math.min(2600/viewBox.w,factor));
-        viewBox.w*=scale;viewBox.h*=scale;
+    function zoom(factor, cx, cy) {
+        const svg = document.getElementById('networkCanvas');
+        const rect = svg.getBoundingClientRect();
+        const px = viewBox.x + ((cx - rect.left) / rect.width) * viewBox.w;
+        const py = viewBox.y + ((cy - rect.top) / rect.height) * viewBox.h;
+        viewBox.w *= factor;
+        viewBox.h *= factor;
+        viewBox.w = Math.max(300, Math.min(2000, viewBox.w));
+        viewBox.h = Math.max(200, Math.min(1500, viewBox.h));
+        viewBox.x = px - ((cx - rect.left) / rect.width) * viewBox.w;
+        viewBox.y = py - ((cy - rect.top) / rect.height) * viewBox.h;
+        currentZoom = 1000 / viewBox.w;
         updateViewBox();
-        const shifted=getPointerSvgPoint(svg,cx,cy);
-        viewBox.x+=anchor.x-shifted.x;viewBox.y+=anchor.y-shifted.y;
-        currentZoom=1500/viewBox.w;updateViewBox();showZoomIndicator();renderMinimap();
+        showZoomIndicator();
+        renderMinimap();
     }
 
     function showZoomIndicator() {
@@ -3658,15 +3726,13 @@ Curadoria de conteúdos"></textarea>
     }
 
     function showTooltip(event, nodeId) {
-        if(matchMedia('(hover:none)').matches)return;
         const d = data[nodeId];
         if (!d) return;
         const tooltip = document.getElementById('tooltip');
         tooltip.querySelector('.tooltip-title').textContent = d.title;
         tooltip.querySelector('.tooltip-subtitle').textContent = d.subtitle;
-        const rect=document.querySelector('.map-shell').getBoundingClientRect();
-        tooltip.style.left = `${Math.max(8,Math.min(rect.width-248,event.clientX-rect.left+16))}px`;
-        tooltip.style.top = `${Math.max(8,Math.min(rect.height-90,event.clientY-rect.top+16))}px`;
+        tooltip.style.left = `${event.clientX + 16}px`;
+        tooltip.style.top = `${event.clientY + 16}px`;
         tooltip.classList.add('visible');
     }
 
@@ -3745,11 +3811,11 @@ Curadoria de conteúdos"></textarea>
             .filter(connectionId => data[connectionId]);
     }
 
-    function getPointerSvgPoint(svg,clientX,clientY) {
-        const matrix=svg.getScreenCTM();
-        if(matrix){const p=svg.createSVGPoint();p.x=clientX;p.y=clientY;return p.matrixTransform(matrix.inverse());}
-        const rect=svg.getBoundingClientRect();
-        return {x:viewBox.x+(clientX-rect.left)*viewBox.w/rect.width,y:viewBox.y+(clientY-rect.top)*viewBox.h/rect.height};
+    function getPointerSvgPoint(svg, clientX, clientY) {
+        return {
+            x: viewBox.x + ((clientX / svg.clientWidth) * viewBox.w),
+            y: viewBox.y + ((clientY / svg.clientHeight) * viewBox.h)
+        };
     }
 
     function setNodePosition(id, x, y) {
@@ -3808,7 +3874,10 @@ Curadoria de conteúdos"></textarea>
     }
 
     function persistData() {
-        // Public research is loaded from the published source, never local edits.
+        localStorage.setItem(DATA_STORAGE_KEY, JSON.stringify(data));
+        localStorage.setItem(NODE_STORAGE_KEY, JSON.stringify(nodes));
+        localStorage.setItem(EDGE_STORAGE_KEY, JSON.stringify(edges));
+        syncPublishedStateTag();
     }
 
     function normalizeCategoryLabel(category) {
@@ -3903,7 +3972,7 @@ Curadoria de conteúdos"></textarea>
         layoutToggleBtn.classList.toggle('hidden', !isAuthenticated);
         publishHtmlBtn.classList.toggle('hidden', !isAuthenticated);
         layoutToggleBtn.textContent = isLayoutMode ? 'Parar mover' : 'Mover nos';
-        // Public read-only mode: no authentication state stored.
+        localStorage.setItem(AUTH_STORAGE_KEY, JSON.stringify({ authenticated: isAuthenticated }));
 
         if (document.getElementById('actionsPanel').classList.contains('open') && activeActionId) {
             renderActionContent(activeActionId);
@@ -4134,7 +4203,6 @@ Curadoria de conteúdos"></textarea>
         const d = data[id];
         if (!d) return;
         document.getElementById('detailPanel').classList.add('open');
-        document.querySelector('#detailPanel .panel-scroll').scrollTop=0;
         document.getElementById('panelCategoryBadge').textContent = d.categoryLabel;
         document.getElementById('panelCategoryBadge').style.background = getGradient(id);
         document.getElementById('panelTitle').textContent = d.title;
@@ -4235,14 +4303,12 @@ Curadoria de conteúdos"></textarea>
     }
 
     function toggleIntroPanel() {
-        const dialog=document.getElementById('aboutDialog');
-        dialog.querySelector('p').textContent='Materialidade e Educação em Rede\n\nNesta versão, o AVA/Univesp aparece como epicentro empírico da cartografia.\n\nA primeira camada mostra os actantes concretos que fazem a experiência acontecer: estudante, tutor, interface, prazos, notificações, dados, nuvem, conteúdos e IA.\n\nA segunda camada traz os operadores analíticos da TAR; a terceira, os contextos teóricos e autorais que sustentam a leitura.\n\nAutoria: Profa Dra Lívia de Pádua Nobrega e Élida Dutra Nogueira.\n\nLicença: CC BY-SA 4.0.';
-        if(typeof dialog.showModal==='function'){if(!dialog.open)dialog.showModal();}else{alert(dialog.querySelector('p').textContent);}
+        alert('Materialidade e Educação em Rede\n\nNesta versão, o AVA/Univesp aparece como epicentro empírico da cartografia.\n\nA primeira camada mostra os actantes concretos que fazem a experiência acontecer: estudante, tutor, interface, prazos, notificações, dados, nuvem, conteúdos e IA.\n\nA segunda camada traz os operadores analíticos da TAR; a terceira, os contextos teóricos e autorais que sustentam a leitura.\n\nAutoria: Profa Dra Lívia de Pádua Nobrega e Élida Dutra Nogueira.\n\nLicença: CC BY-SA 4.0.');
     }
 
     function toggleTheme() {
         document.documentElement.setAttribute('data-theme', 'light');
-        // Institutional light theme.
+        localStorage.setItem('theme', 'light');
     }
 
     function getCurrentHtmlFileName() {
@@ -4336,9 +4402,7 @@ Curadoria de conteúdos"></textarea>
     }
 
     function toggleLegend() {
-        const legend=document.getElementById('legend');
-        const collapsed=legend.classList.toggle('collapsed');
-        legend.querySelector('.legend-toggle').setAttribute('aria-expanded',String(!collapsed));
+        document.getElementById('legend').classList.toggle('collapsed');
     }
 
     function openAuthModal() {
@@ -4552,7 +4616,7 @@ Curadoria de conteúdos"></textarea>
 
     function init() {
         document.documentElement.setAttribute('data-theme', 'light');
-        // Institutional light theme.
+        localStorage.setItem('theme', 'light');
         normalizeNodeLayout();
         persistData();
         syncPublishedStateTag();
@@ -4561,7 +4625,7 @@ Curadoria de conteúdos"></textarea>
         setupSearch();
         setupKeyboardShortcuts();
         setupAuth();
-        // Editing forms are intentionally not bound in the public build.
+        setupNodeCreation();
         updateFocusPanel();
         if (document.fonts?.ready) {
             document.fonts.ready.then(() => {
