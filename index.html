@@ -2442,11 +2442,7 @@ Curadoria de conteúdos"></textarea>
     const publishedState = readPublishedState();
 
     function loadEditableData() {
-        const base=cloneDefaultData();
-        Object.entries(publishedState.data||{}).forEach(([id,entry])=>{
-            if(entry&&typeof entry==='object')base[id]=base[id]?{...base[id],...entry}:entry;
-        });
-        return base;
+        return JSON.parse(JSON.stringify(publishedState.data));
     }
 
     let data = loadEditableData();
@@ -2560,15 +2556,11 @@ Curadoria de conteúdos"></textarea>
     }
 
     function loadNodes() {
-        const merged=new Map(cloneDefaultNodes().map(node=>[node.id,node]));
-        publishedState.nodes.forEach(node=>{if(node?.id)merged.set(node.id,merged.has(node.id)?{...merged.get(node.id),...node}:node);});
-        return Array.from(merged.values());
+        return JSON.parse(JSON.stringify(publishedState.nodes));
     }
 
     function loadEdges() {
-        const merged=new Map();
-        [...cloneDefaultEdges(),...publishedState.edges].forEach(edge=>{if(edge?.from&&edge?.to)merged.set(edge.from+'::'+edge.to+'::'+(edge.type||'primary'),edge);});
-        return Array.from(merged.values());
+        return JSON.parse(JSON.stringify(publishedState.edges));
     }
 
     let nodes = loadNodes();
@@ -2718,9 +2710,7 @@ Curadoria de conteúdos"></textarea>
         persistData();
     }
 
-    applyReportModelVersion();
-    applyArticleAuthorLayer();
-    applyLayoutVersion();
+    // Published research is authoritative. Legacy editor migrations are not executed.
 
     // ACOES DO AVA/UNIVESP (seção nova)
     let actionsData = loadActions();
@@ -2728,26 +2718,11 @@ Curadoria de conteúdos"></textarea>
     let currentRolesLookup = {};
 
     function loadActions() {
-        const base = JSON.parse(JSON.stringify(defaultActions));
-        try {
-            const raw = localStorage.getItem(ACTIONS_STORAGE_KEY);
-            const saved = raw ? JSON.parse(raw) : (publishedState.actions && typeof publishedState.actions === 'object' ? publishedState.actions : null);
-            if (!saved) return base;
-            Object.keys(base).forEach(id => {
-                if (saved[id]) base[id] = { ...base[id], ...saved[id] };
-            });
-        } catch (error) {
-            console.warn('Não foi possível carregar ações.', error);
-        }
-        return base;
+        return JSON.parse(JSON.stringify(publishedState.actions));
     }
 
     function persistActions() {
-        try {
-            localStorage.setItem(ACTIONS_STORAGE_KEY, JSON.stringify(actionsData));
-        } catch (error) {
-            console.warn('Não foi possível salvar ações.', error);
-        }
+        // Public read-only map: no local edits.
     }
 
     function openActionsPanel() {
@@ -4586,7 +4561,7 @@ Curadoria de conteúdos"></textarea>
         setupSearch();
         setupKeyboardShortcuts();
         setupAuth();
-        setupNodeCreation();
+        // Editing forms are intentionally not bound in the public build.
         updateFocusPanel();
         if (document.fonts?.ready) {
             document.fonts.ready.then(() => {
