@@ -1,0 +1,9 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Public localStorage namespace, not an authentication credential"
+condition = "AND"
+paths = ['''(^|/)index\.html$''']
+regexTarget = "secret"
+regexes = ['''^mapa-materialidade-v5-auth-v1$''']
