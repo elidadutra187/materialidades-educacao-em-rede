@@ -14,6 +14,10 @@ Explore nós, relações, categorias e conceitos. O mapa permite visualizar cone
 
 ## Metodologia e limites
 
+Consulte [o procedimento de leitura e reprodução](METODOLOGIA.md),
+[as referências iniciais verificadas](REFERENCIAS.md) e
+[a política de utilização dos dados](POLITICA-DE-DADOS.md).
+
 A cartografia é um instrumento interpretativo. Relações conceituais e relatos devem ser lidos em seu contexto; não constituem evidência de causalidade ou de falhas técnicas verificadas. Antes de reutilizar dados de terceiros, observe privacidade, direitos autorais e as orientações éticas da pesquisa.
 
 ## Executar localmente
